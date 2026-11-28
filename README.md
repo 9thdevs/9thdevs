@@ -1,47 +1,61 @@
 <div align="center">
 
-# 9th
-**Minecraft Server Developer • Discord Bot Builder • Config & Plugin Creator**
+  <!-- Clean Dark Banner / Typing Header -->
+  <img src="https://vercel.app" width="100%" />
 
-[![GitHub](https://shields.io)](https://github.com)
-[![Discord](https://shields.io)](https://discord.com)
-[![Location](https://shields.io)](#)
+  <br/>
+
+  <!-- Working Profile Badges -->
+  <a href="https://github.com/9thdevs">
+    <img src="https://shields.io" alt="GitHub" />
+  </a>
+  <a href="https://discord.com">
+    <img src="https://shields.io" alt="Discord" />
+  </a>
+  <img src="https://shields.io" alt="Location" />
 
 </div>
 
 ---
 
-### About Me
+### ⚡ About Me
 
-I'm **9th**, a developer focused on competitive Minecraft servers, optimized configurations, and Discord automation tools.
+I'm **9th**, a developer focused on competitive Minecraft networks, optimized server setups, and custom Discord automation.
 
-- **Minecraft Development:** Building and optimizing Java servers (**FFA**, **KitPvP**, and **SMP**) on **Paper** and **Folia**
-- **Discord Bots:** Creating custom moderation, ticket, and server-utility bots
-- **Current Focus:** Developing and scaling **9th FFA**
-
----
-
-### Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Java` `JavaScript` `TypeScript` `Python` `HTML/CSS` |
-| **Minecraft & Server** | `PaperMC` `Folia` `YAML` `Linux` |
-| **Tools & Platforms** | `Node.js` `Git` `GitHub` `VS Code` `Discord.js` |
+* ⚔️ **Minecraft Networks:** Developing & optimizing Java servers (**FFA**, **KitPvP**, and **SMP**) on **Paper** and **Folia**
+* 🤖 **Discord Automation:** Building custom moderation, ticket, and utility bots
+* 🛠️ **Server Tooling:** Crafting clean, lag-free plugin configs and PvP mechanics
+* 🚀 **Current Focus:** Building and scaling **9th FFA**
 
 ---
 
-### Featured Projects
+### 🛠️ Tech & Tools I Use
 
-| Project | Description | Stack |
+<div align="center">
+  <img src="https://skillicons.dev" alt="Tech Stack" />
+</div>
+
+---
+
+### 📂 Featured Projects
+
+| Project | What It Does | Built With |
 | :--- | :--- | :--- |
-| **[9th FFA](https://github.com)** | High-performance 1.21 PvP & KitPvP FFA server setup | `Java` `Paper` |
-| **[9th Bot](https://github.com)** | Custom Discord moderation, ticket, and utility bot | `JavaScript` `Node.js` |
-| **[Server Configs](https://github.com)** | Optimized plugin configurations for competitive PvP | `YAML` `Paper` |
+| **[9th FFA](https://github.com/9thdevs/9th)** | High-performance 1.21 PvP & KitPvP FFA server setup | `Java` `Paper` |
+| **[9th Bot](https://github.com/9thdevs/9th)** | Custom Discord moderation, ticket, and utility bot | `JavaScript` `Node.js` |
+| **[PvP Configs](https://github.com/9thdevs/9th)** | Optimized plugin configurations for competitive combat | `YAML` `Paper` |
 
 ---
 
-### Connect
+### 📊 GitHub Activity
 
-- **GitHub:** [://github.com](https://github.com)
-- **Projects:** Check out my pinned repositories below for public releases and configs.
+<div align="center">
+  <img height="165" src="https://vercel.app" alt="9thdevs GitHub Stats" />
+  <img height="165" src="https://vercel.app" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Add me on Discord: <b>@thvl</b> • Check out my repos at <a href="https://github.com/9thdevs"><b>github.com/9thdevs</b></a></sub>
+</div>
