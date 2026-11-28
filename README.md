@@ -1,34 +1,34 @@
 <div align="center">
 
-```text
- █████╗ ████████╗██╗  ██╗
-██╔══██╗╚══██╔══╝██║  ██║
-╚██████║   ██║   ███████║
- ╚═══██║   ██║   ██╔══██║
- █████╔╝   ██║   ██║  ██║
- ╚════╝    ╚═╝   ╚═╝  ╚═╝
+```diff
+-  █████╗ ████████╗██╗  ██╗
++ ██╔══██╗╚══██╔══╝██║  ██║
+- ╚██████║   ██║   ███████║
++  ╚═══██║   ██║   ██╔══██║
+-  █████╔╝   ██║   ██║  ██║
++  ╚════╝    ╚═╝   ╚═╝  ╚═╝
 ```
 
-**MINECRAFT SERVER DEVELOPER • DISCORD BOT BUILDER • CONFIG CREATOR**
+❄️ **MINECRAFT SERVER DEVELOPER • DISCORD BOT BUILDER • CONFIG CREATOR** ❄️
 
-`GitHub: @9thdevs` • `Discord: @thvl` • `Romania`
+`🎄 GitHub: @9thdevs` • `🎁 Discord: @thvl` • `❄️ Romania`
 
 </div>
 
 ---
 
-### `// ABOUT`
+### `// ABOUT` 🎄
 
 I'm **9th** — building competitive Minecraft networks, optimized server setups, and custom Discord automation.
 
-* **Minecraft Networks** — Developing & optimizing Java servers (**FFA**, **KitPvP**, **SMP**) on `Paper` & `Folia`
-* **Discord Automation** — Custom moderation, ticket, and server-utility bots
-* **Server Tooling** — Clean, lag-free plugin configurations and combat mechanics
-* **Active Project** — Building and scaling **9th FFA**
+* 🔴 **Minecraft Networks** — Developing & optimizing Java servers (**FFA**, **KitPvP**, **SMP**) on `Paper` & `Folia`
+* 🟢 **Discord Automation** — Custom moderation, ticket, and server-utility bots
+* ⚪ **Server Tooling** — Clean, lag-free plugin configurations and combat mechanics
+* ❄️ **Active Project** — Building and scaling **9th FFA**
 
 ---
 
-### `// STACK`
+### `// STACK` 🎁
 
 | Domain | Tools & Languages |
 | :--- | :--- |
@@ -38,7 +38,7 @@ I'm **9th** — building competitive Minecraft networks, optimized server setups
 
 ---
 
-### `// FEATURED WORK`
+### `// FEATURED WORK` ❄️
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
@@ -50,6 +50,6 @@ I'm **9th** — building competitive Minecraft networks, optimized server setups
 
 <div align="center">
 
-**DM on Discord: `thvl`** — **[://github.com](https://github.com)**
+🎄 **DM on Discord: `thvl`** — **[://github.com](https://github.com)** 🎄
 
 </div>
