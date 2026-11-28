@@ -7,10 +7,12 @@
   <br/>
 
   <a href="https://github.com">
-    <img src="https://shields.io" alt="Website" />
+    <img src="https://shields.io" alt="GitHub" />
+  </a>
+  <a href="https://discord.com">
+    <img src="https://shields.io" alt="Discord" />
   </a>
   <img src="https://shields.io" alt="Location" />
-  <img src="https://laobi.icu" alt="Profile views" />
 
 </div>
 
@@ -36,15 +38,6 @@ I'm **9th**, a developer from Romania. Most of what I build is Java for Minecraf
 | **[9th FFA](https://github.com)** | High-performance 1.21 PvP & KitPvP FFA server setup | Java, Paper, Folia |
 | **[9th Bot](https://github.com)** | Custom Discord moderation, ticket, and utility bot | JavaScript, Node.js |
 | **[PvP Configs](https://github.com)** | Optimized plugin configurations for competitive PvP | YAML, Paper |
-
-### GitHub stats
-
-<div align="center">
-  <img height="165" src="https://vercel.app" alt="9thdevs GitHub Stats" />
-  <img height="165" src="https://vercel.app" alt="Most Used Languages" />
-  <br/>
-  <img height="165" src="https://demolab.com" alt="GitHub Streak" />
-</div>
 
 <br/>
 
