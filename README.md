@@ -11,19 +11,19 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 Hey, I'm **9thdevs**, a Minecraft developer who loves building custom gameplay for servers.
 I focus on **Paper plugins**, **custom weapons and abilities**, and **competitive game modes** like FFA and SMP.
 
-- 🔨 Currently building a **Minecraft FFA server** with custom weapons (dash maces, dash swords, venom spears)
-- ⚙️ Developing custom plugins for **announcements, combat mechanics, and server utilities**
-- 🌱 Always learning new APIs, optimization tricks, and better ways to structure plugins
-- 💬 Open to collaboration, feedback, and server dev projects
+-  Currently building a **Minecraft FFA server** with custom weapons (dash maces, dash swords, venom spears)
+-  Developing custom plugins for **announcements, combat mechanics, and server utilities**
+-  Always learning new APIs, optimization tricks, and better ways to structure plugins
+-  Open to collaboration, feedback, and server dev projects
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -50,7 +50,7 @@ I focus on **Paper plugins**, **custom weapons and abilities**, and **competitiv
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### ⚔️ FFA Server Plugin Suite
 A custom-built FFA experience inspired by competitive Minecraft servers.
@@ -58,17 +58,17 @@ A custom-built FFA experience inspired by competitive Minecraft servers.
 - Ability cooldowns and particle/sound effects
 - Built on **Paper 1.21.11**
 
-### 📢 Custom Announcements Plugin
+###  Custom Announcements Plugin
 Configurable, auto-broadcasting announcements with formatting support.
 - Timed broadcasts and custom messages
 - MiniMessage color/format support
 - Simple `config.yml` setup
 
-> 📌 *Pin your best repos here and link them, e.g. `[Repo Name](https://github.com/9thdevs/repo-name)`*
+>  *Pin your best repos here and link them, e.g. `[Repo Name](https://github.com/9thdevs/repo-name)`*
 
 ---
 
-## 💻 Code Style
+##  Code Style
 
 ```java
 public class NinthDev extends JavaPlugin {
@@ -89,7 +89,7 @@ public class NinthDev extends JavaPlugin {
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
